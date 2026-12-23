@@ -1,3 +1,5 @@
+> **This repository is archived and no longer maintained.** It was built for 2018-era Raspberry Pi Kubernetes and hasn't kept up with current Kubernetes or Raspberry Pi OS. Existing Galaxy installs keep working, but there will be no further fixes.
+
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
